@@ -429,7 +429,7 @@ export const INSIDE = {
 
   dispatch: {
     eyebrow: "§03 · THE DISPATCHER",
-    headline: "34 handlers, one function.",
+    headline: "36 route handlers, one function.",
     lede:
       "Vercel's Hobby tier caps a deployment at 12 serverless functions. Cadence has 34 API handlers. So all of them ship inside a single catch-all function that routes by URL path.",
     body:
